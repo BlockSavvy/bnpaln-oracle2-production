@@ -1,0 +1,23 @@
+# bnPALN Oracle 2 Configuration - Binance/Bitstamp Price Feeds
+
+[oracle]
+id = "oracle2"
+name = "Oracle 2 (Binance/Bitstamp)"
+port = 8080
+update_interval = 30
+consensus_threshold = 0.02
+
+[price_feeds]
+sources = ["binance", "bitstamp", "okex", "huobi"]
+weights = [0.4, 0.3, 0.2, 0.1]
+timeout = 10
+
+[monitoring]
+health_check_interval = 30
+log_level = "info"
+metrics_enabled = true
+
+[deployment]
+app_name = "bnpaln-oracle2"
+region = "nyc1"
+environment = "production"
